@@ -83,7 +83,7 @@ Tenho experiência na estruturação de pipelines de dados, consultas em bancos 
   <img 
     alt="GitHub Stats" 
     height="195" 
-    src="https://github-readme-stats.vercel.app/api?username=joaocheles-droid&show_icons=true&theme=tokyonight&locale=pt-br" 
+    src="https://streak-stats.demolab.com/?user=joaocheles-droid&theme=tokyonight&locale=pt_BR" 
   />
   <img 
     alt="Top Langs" 
