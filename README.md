@@ -85,9 +85,9 @@ Tenho experiência na estruturação de pipelines de dados, consultas em bancos 
     height="195" 
     src="https://streak-stats.demolab.com/?user=joaocheles-droid&theme=tokyonight&locale=pt_BR" 
   />
-  <img 
-    alt="Top Langs" 
-    height="195" 
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaocheles-droid&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
-  />
+ <img 
+  alt="Top Langs" 
+  height="195" 
+  src="https://github-stats-extended.vercel.app/api/top-langs/?username=joaocheles-droid&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+/>
 </p>
